@@ -10,3 +10,16 @@ Very Windows style...
 cargo build
 ./target/debug/russel.exe [name]
 ```
+
+## Errors
+
+Explain compilation errors
+
+```
+cargo --explain <error code>
+```
+
+```
+cargo --explain E0382
+rustc --explain E0382
+```
