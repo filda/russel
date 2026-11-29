@@ -11,6 +11,22 @@ cargo build
 ./target/debug/russel.exe [name]
 ```
 
+# Tests and Coverage
+
+Mark your tests with `#[cfg(test)]` macro to exclude them from production build
+
+Run tests.
+
+```
+cargo test
+```
+
+With coverage
+```
+cargo llvm-cov
+cargo llvm-cov --html
+```
+
 ## Errors
 
 Explain compilation errors
