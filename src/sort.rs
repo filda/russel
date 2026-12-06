@@ -18,8 +18,6 @@ pub fn sort_bubble(numbers: Vec<c_long>) -> Vec<c_long> {
         }
     }
 
-    // vec![numbers[0], numbers[1], numbers[2], numbers[3], numbers[4]]
-    // println!("{:?}", sorted);
     sorted
 }
 
