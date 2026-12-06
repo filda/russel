@@ -33,7 +33,7 @@ fn main() {
         _ => {
             println!("Multi-call");
         }
-    };
+    }
 
     sort::sort_bubble(vec![5]);
 }
