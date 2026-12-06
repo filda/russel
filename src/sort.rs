@@ -26,7 +26,7 @@ mod tests {
     use crate::sort::sort_bubble;
 
     #[test]
-    fn it_works() {
+    fn it_sorts() {
         let numbers = vec![5, 1, 3, 10, 2, 4];
         assert_eq!(sort_bubble(numbers), vec![1, 2, 3, 4, 5, 10]);
     }
