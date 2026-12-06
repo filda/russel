@@ -1,3 +1,5 @@
+mod sort;
+
 use std::env;
 
 fn main() {
@@ -20,12 +22,20 @@ fn main() {
     let names: Vec<String> = env::args().skip(1).collect();
 
     println!("{}", hello_multi(names));
-    
+
     match env::args().count() {
-        1 => {println!("Without argument"); },
-        2 => {println!("With name"); },
-        _ => {println!("Multi-call"); },
+        1 => {
+            println!("Without argument");
+        }
+        2 => {
+            println!("With name");
+        }
+        _ => {
+            println!("Multi-call");
+        }
     };
+
+    sort::sort_bubble(vec![5]);
 }
 
 fn hello_multi(names: Vec<String>) -> String {
