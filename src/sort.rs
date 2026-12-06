@@ -5,9 +5,9 @@ pub fn sort_bubble(numbers: Vec<c_long>) -> Vec<c_long> {
 
     let mut number: c_long;
 
-    let mut swapped: bool = true;
+    let mut swapped: bool;
 
-    while swapped == true {
+    loop {
         swapped = false;
         for i in 0..(sorted.len() - 1) {
             if sorted[i] > sorted[i + 1] {
@@ -16,6 +16,9 @@ pub fn sort_bubble(numbers: Vec<c_long>) -> Vec<c_long> {
                 sorted[i + 1] = number;
                 swapped = true;
             }
+        }
+        if !swapped {
+            break;
         }
     }
 
