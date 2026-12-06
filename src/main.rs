@@ -11,8 +11,8 @@ fn main() {
 
     let first: Option<String> = env::args().nth(1);
 
-    if first.is_some() {
-        println!("Hello, {}!", first.unwrap());
+    if let Some(first_value) = first {
+        println!("Hello, {first_value}!");
     } else {
         println!("Hello, world!");
     }
@@ -21,7 +21,7 @@ fn main() {
 
     let names: Vec<String> = env::args().skip(1).collect();
 
-    println!("{}", hello_multi(names));
+    println!("{}", hello_multi(&names));
 
     match env::args().count() {
         1 => {
@@ -38,7 +38,7 @@ fn main() {
     sort::sort_bubble(vec![5]);
 }
 
-fn hello_multi(names: Vec<String>) -> String {
+fn hello_multi(names: &[String]) -> String {
     format!("Hello, {}!", names.join(", "))
 }
 
@@ -49,12 +49,12 @@ mod tests {
     #[test]
     fn it_works() {
         let names = vec!["Jarmila".to_string(), "Hynek".to_string()];
-        assert_eq!(hello_multi(names), "Hello, Jarmila, Hynek!");
+        assert_eq!(hello_multi(&names), "Hello, Jarmila, Hynek!");
     }
 }
 
 #[test]
 fn test_multi() {
     let names = vec!["Jarmila".to_string(), "Hynek".to_string()];
-    assert_eq!(hello_multi(names), "Hello, Jarmila, Hynek!");
+    assert_eq!(hello_multi(&names), "Hello, Jarmila, Hynek!");
 }
