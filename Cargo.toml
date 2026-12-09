@@ -10,4 +10,6 @@ members = ["brambora", "hello"]
 
 [lints.clippy]
 pedantic = { level = "deny", priority = -1 }
-unwrap_used = "warn"
+unwrap_used = "deny"
+shadow_reuse = "deny"
+shadow_unrelated = "deny"

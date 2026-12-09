@@ -1,7 +1,7 @@
-use std::ffi::c_long;
 
-pub fn sort_bubble(numbers: Vec<c_long>) -> Vec<c_long> {
-    let mut sorted: Vec<c_long> = numbers;
+#[must_use]
+pub fn sort_bubble(numbers: Vec<i64>) -> Vec<i64> {
+    let mut sorted: Vec<i64> = numbers;
 
     let mut swapped: bool;
 

@@ -35,7 +35,8 @@ fn main() {
         }
     }
 
-    sort::sort_bubble(vec![5]);
+    let sorted = sort::sort_bubble(vec![5]);
+    println!("{sorted:?}");
 }
 
 fn hello_multi(names: &[String]) -> String {
