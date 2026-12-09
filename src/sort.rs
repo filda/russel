@@ -1,15 +1,13 @@
 
 #[must_use]
-pub fn sort_bubble(numbers: Vec<i64>) -> Vec<i64> {
-    let mut sorted: Vec<i64> = numbers;
-
+pub fn sort_bubble(mut numbers: Vec<i64>) -> Vec<i64> {
     let mut swapped: bool;
 
     loop {
         swapped = false;
-        for i in 0..sorted.len().saturating_sub(1) {
-            if sorted[i] > sorted[i + 1] {
-                sorted.swap(i, i + 1);
+        for i in 0..numbers.len().saturating_sub(1) {
+            if numbers[i] > numbers[i + 1] {
+                numbers.swap(i, i + 1);
                 swapped = true;
             }
         }
@@ -18,7 +16,7 @@ pub fn sort_bubble(numbers: Vec<i64>) -> Vec<i64> {
         }
     }
 
-    sorted
+    numbers
 }
 
 #[cfg(test)]
